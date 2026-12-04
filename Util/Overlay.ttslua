@@ -27,7 +27,7 @@ end
 
 ---------------------------------------------------------------------------------------------------
 
-local function Overlay_Dud() end
+function KdmMovementOverlayIgnoreClick() end
 
 function OverlayClass:ClampAndAddRect(left, top, width, height, color)
     local grid = self.grid
@@ -53,7 +53,7 @@ function OverlayClass:ClampAndAddRect(left, top, width, height, color)
     local l = self.object.positionToLocal(grid:Object().positionToWorld({ x, self.height, z }))
     local squareSize = 10900    -- this depends on the size/scale of the underlying object, it should be a parameter not hard-coded
     self.object.createButton({
-        function_owner = self,
+        function_owner = GLOBAL_OBJECT,
         position = { x = -l.x, y = l.y, z = l.z },
         scale = { x = 0.1, y = 0.1, z = 0.1 },
         width = squareSize * width,
@@ -61,7 +61,7 @@ function OverlayClass:ClampAndAddRect(left, top, width, height, color)
         color = color,
         hover_color = color,
         press_color = color,
-        click_function = "Overlay_Dud",
+        click_function = "KdmMovementOverlayIgnoreClick",
     })
 end
 
