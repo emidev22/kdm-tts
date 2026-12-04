@@ -41,7 +41,7 @@ def main():
         save["LuaScript"] = bundle.read_text(encoding="utf-8")
 
     remove_stale_music(save)
-    save["SaveName"] = "KDM - Meï Fork (Local Build)"
+    save["SaveName"] = "People of the Fork (Local Build)"
     with args.output_save.open("x", encoding="utf-8") as output:
         json.dump(save, output, ensure_ascii=True)
         output.write("\n")

@@ -1,6 +1,12 @@
-# Kingdom Death: Monster for Tabletop Simulator
+# People of the Fork
 
-A source fork of [Meï's scripted Kingdom Death: Monster table](https://github.com/MeixDev/kdm-tts). The current focus is TTS 2.0 compatibility and reliable campaign automation.
+People of the Fork is a source fork of [Meï's scripted Kingdom Death: Monster table](https://github.com/MeixDev/kdm-tts) for Tabletop Simulator.
+
+## Project priorities
+
+1. **Stability first.** Make existing features reliable on TTS 2.0. Refactor fragile code, test regressions, and improve performance where there is a measurable bottleneck.
+2. **Useful automation.** Add dice rollers and gear-grid assistance that reduce bookkeeping and keep players in control of rules decisions.
+3. **Current game content.** Incorporate verified newer editions and official corrections where the relevant components are available.
 
 ## Local build
 
@@ -10,7 +16,7 @@ Install Python 3 and put the `luabundler` command on your PATH. Use a local copy
 python3 build.py /path/to/2722193701.json /path/to/Saves/TS_Save_989.json
 ```
 
-Choose an unused save slot. The builder packages the current Global script into a separate save and removes the stale **Fighting Gold** audio reference while preserving other music settings. Load **KDM - Meï Fork (Local Build)** in TTS. On TTS 2.0, check Fighting Arts Reset and a survivor counter to verify the object UI scale fix.
+Choose an unused save slot. The builder packages the current Global script into a separate save and removes the stale **Fighting Gold** audio reference while preserving other music settings. Load **People of the Fork (Local Build)** in TTS. On TTS 2.0, check Fighting Arts Reset and a survivor counter to verify the object UI scale fix.
 
 ## Credits
 

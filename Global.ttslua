@@ -56,7 +56,7 @@ function onLoad(saveJson)
     Expansion.Init(saveState.Expansion or {})
     --
     Log.Init(e)
-    log:Printf("Meï's Kingdom Death: Monster Mod v%s", KDM_VERSION)
+    log:Printf("People of the Fork v%s", KDM_VERSION)
     log:Printf("This mod is a fork of Misterslack's and Farbod's mods. Check'em out!")
     --
     Armor.Init(e)
