@@ -56,7 +56,7 @@ function Ui.Create3d(id, object, z)
             positionFactor = 100,
             widthFactor = 1000,
             heightFactor = 1000,
-            scale = "0.1 0.1",
+            scale = "0.1 0.1 0.1",
             children = object.UI.getXmlTable(),
             attributes = {
                 id = id,

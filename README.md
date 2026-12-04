@@ -1,7 +1,27 @@
-# kdm-tts
-Source for my Kingdom Death: Monster mod for Tabletop Simulator (https://steamcommunity.com/sharedfiles/filedetails/?id=2112101994)
+# Kingdom Death: Monster for Tabletop Simulator
 
-# Version 1.2
+A source fork of [Meï's scripted Kingdom Death: Monster table](https://github.com/MeixDev/kdm-tts). The current focus is TTS 2.0 compatibility and reliable campaign automation.
+
+## Local build
+
+Install Python 3 and put the `luabundler` command on your PATH. Use a local copy of [Meï's Workshop save](https://steamcommunity.com/sharedfiles/filedetails/?id=2722193701) as the input. The repository contains the Lua sources.
+
+```sh
+python3 build.py /path/to/2722193701.json /path/to/Saves/TS_Save_989.json
+```
+
+Choose an unused save slot. The builder packages the current Global script into a separate save and removes the stale **Fighting Gold** audio reference while preserving other music settings. Load **KDM - Meï Fork (Local Build)** in TTS. On TTS 2.0, check Fighting Arts Reset and a survivor counter to verify the object UI scale fix.
+
+## Credits
+
+- [Misterslack (jordanmchavez)](https://github.com/jordanmchavez/kdm-tts) created the original scripted mod in this fork lineage.
+- [Farbod (Farbod678)](https://github.com/Farbod678/kdm-tts) maintained the fork that Meï built on.
+- [Meï (MeixDev)](https://github.com/MeixDev/kdm-tts) maintained the immediate upstream fork and its Workshop table.
+- Thanks to the broader mod community and the contributors credited in the [original Workshop listing](https://steamcommunity.com/sharedfiles/filedetails/?id=2112101994). Kingdom Death: Monster is created by Adam Poots Games.
+
+## Upstream changelog
+
+### Version 1.2
 * Fixed Gloom-Coated Arrow not showing up in Battle UI
 * Fixed Sky Harpoon stats: 1 -> 2 speed
 * "Next Turn" button now always moves the monster controller to the next player, regardless of whether there's a living survivor present.
